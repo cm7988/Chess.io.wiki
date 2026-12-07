@@ -1,2 +1,2 @@
 Welcome to the Chess.io wiki!
-Rook![alt](https://static.wikia.nocookie.net/chess/images/9/97/LightRook.png/revision/latest?cb=20230320152615)
+Rook: ![alt](https://static.wikia.nocookie.net/chess/images/9/97/LightRook.png/revision/latest?cb=20230320152615)
